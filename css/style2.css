@@ -1,0 +1,23 @@
+/* تنسيق الكمبيوتر (الشاشات الكبيرة) */
+.container {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.box {
+    width: 30%; /* العناصر جنب بعض في الكمبيوتر */
+    background-color: lightblue;
+}
+
+/* تنسيق الموبايل (الشاشات الصغيرة) */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column; /* العناصر تحت بعض في الموبايل */
+    }
+
+    .box {
+        width: 100%; /* العنصر ياخد عرض الشاشة كلها */
+        margin-bottom: 10px;
+    }
+}
